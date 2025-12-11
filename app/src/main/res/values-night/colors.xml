@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de Colores para Modo Noche -->
+
+    <!-- Colores base oscuros -->
+    <color name="dark_background">#121212</color> <!-- Fondo principal (Material Design standard) -->
+    <color name="dark_surface">#1E1E1E</color> <!-- Color para tarjetas y superficies -->
+    <color name="dark_on_primary">#FFFFFF</color> <!-- Texto sobre color primario -->
+    <color name="dark_on_surface">#E0E0E0</color> <!-- Texto principal sobre superficies oscuras -->
+    <color name="dark_on_surface_secondary">#A0A0A0</color> <!-- Texto secundario -->
+
+    <!-- Adaptación de los colores principales para noche -->
+    <color name="orange_pastel">#E5942D</color> <!-- Naranja ligeramente más oscuro para reducir brillo -->
+    <color name="orange_pastel_dark">#D8892A</color>
+    <color name="orange_pastel_light">#F0B36B</color>
+
+    <!-- Colores de estado para noche -->
+    <color name="success_green">#66BB6A</color>
+    <color name="warning_yellow">#FFCA28</color>
+    <color name="error_red">#EF5350</color>
+
+    <!-- Colores de Material Design (reemplazados para consistencia) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

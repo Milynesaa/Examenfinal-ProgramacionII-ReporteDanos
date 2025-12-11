@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categorias_danos">
+        <item>🕳️ Baches</item>
+        <item>🚦 Semáforos</item>
+        <item>💡 Alumbrado</item>
+        <item>🗑️ Basura</item>
+        <item>🚰 Alcantarillas</item>
+        <item>🌳 Arbolado y Parques</item>
+        <item>⚠️ Señalización</item>
+        <item>Otros</item>
+    </string-array>
+</resources>

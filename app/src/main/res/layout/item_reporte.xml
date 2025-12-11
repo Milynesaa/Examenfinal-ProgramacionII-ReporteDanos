@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardViewReporte"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    app:strokeColor="@color/orange_pastel_light"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Imagen del reporte -->
+        <ImageView
+            android:id="@+id/ivFotoReporte"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerCrop"
+            android:background="@color/gray_light"
+            android:contentDescription="Foto del daño"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@android:drawable/ic_menu_camera" />
+
+        <!-- Placeholder cuando no hay foto -->
+        <TextView
+            android:id="@+id/tvNoFoto"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:text="📷"
+            android:textSize="40sp"
+            android:gravity="center"
+            android:background="@color/gray_light"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Chip de Categoría -->
+        <TextView
+            android:id="@+id/tvCategoriaReporte"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/chip_background"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:layout_marginStart="12dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivFotoReporte"
+            tools:text="🕳️ Baches" />
+
+        <!-- Título del reporte -->
+        <TextView
+            android:id="@+id/tvTituloReporte"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintStart_toEndOf="@id/ivFotoReporte"
+            app:layout_constraintEnd_toStartOf="@/id/ivEstadoSincronizacion"
+            app:layout_constraintTop_toBottomOf="@+id/tvCategoriaReporte"
+            tools:text="Bache en Avenida Principal" />
+
+        <!-- Descripción -->
+        <TextView
+            android:id="@+id/tvDescripcionReporte"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="@color/gray_dark"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintStart_toEndOf="@id/ivFotoReporte"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTituloReporte"
+            tools:text="Bache grande que puede causar accidentes" />
+
+        <!-- Ubicación -->
+        <TextView
+            android:id="@+id/tvUbicacionReporte"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textColor="@color/gray_medium"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="8dp"
+            android:drawablePadding="4dp"
+            app:drawableStartCompat="@android:drawable/ic_dialog_map"
+            app:drawableTint="@color/orange_pastel"
+            app:layout_constraintStart_toEndOf="@id/ivFotoReporte"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvDescripcionReporte"
+            tools:text="📍 -25.2637, -57.5759" />
+
+        <!-- Fecha -->
+        <TextView
+            android:id="@+id/tvFechaReporte"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="11sp"
+            android:textColor="@color/gray_medium"
+            android:maxLines="1"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:drawablePadding="4dp"
+            app:drawableStartCompat="@android:drawable/ic_menu_recent_history"
+            app:drawableTint="@color/orange_pastel"
+            app:layout_constraintStart_toEndOf="@id/ivFotoReporte"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvUbicacionReporte"
+            tools:text="📅 2024-12-10 14:30" />
+
+        <!-- Indicador de sincronización -->
+        <ImageView
+            android:id="@+id/ivEstadoSincronizacion"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="Estado de sincronización"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@android:drawable/presence_online" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">🚧 Reporte Daños</string>
+
+    <!-- MainActivity -->
+    <string name="main_title">📋 Reportes de Daños</string>
+    <string name="btn_nuevo_reporte">➕ Nuevo Reporte</string>
+    <string name="btn_sincronizar">🔄 Sincronizar</string>
+    <string name="no_reportes">📭 No hay reportes registrados</string>
+    <string name="menu_logs">📝 Ver Logs</string>
+
+    <!-- AgregarReporteActivity -->
+    <string name="agregar_title">➕ Nuevo Reporte</string>
+    <string name="editar_title">✏️ Editar Reporte</string>
+    <string name="hint_titulo">Título del daño</string>
+    <string name="hint_descripcion">Describe el daño encontrado...</string>
+    <string name="btn_tomar_foto">📷 Tomar Foto</string>
+    <string name="btn_obtener_ubicacion">📍 Obtener Ubicación</string>
+    <string name="btn_guardar">💾 Guardar</string>
+    <string name="label_ubicacion">📍 Ubicación GPS</string>
+    <string name="label_fecha">📅 Fecha y Hora</string>
+    <string name="ubicacion_obtenida">Lat: %1$.4f, Lng: %2$.4f</string>
+
+    <!-- DetalleReporteActivity -->
+    <string name="detalle_title">🔍 Detalle del Reporte</string>
+    <string name="btn_editar">✏️ Editar</string>
+    <string name="btn_eliminar">🗑️ Eliminar</string>
+    <string name="btn_enviar_servidor">📤 Enviar al Servidor</string>
+    <string name="estado_sincronizado">✅ Sincronizado</string>
+    <string name="estado_pendiente">⏳ Pendiente</string>
+    <string name="title_activity_mapa_reportes">Mapa de Reportes</string>
+
+    <!-- Mensajes -->
+    <string name="error_titulo_vacio">⚠️ El título es obligatorio</string>
+    <string name="error_descripcion_vacia">⚠️ La descripción es obligatoria</string>
+    <string name="error_ubicacion">❌ No se pudo obtener la ubicación</string>
+    <string name="error_camara">❌ Error al abrir la cámara</string>
+    <string name="reporte_guardado">✅ Reporte guardado exitosamente</string>
+    <string name="reporte_eliminado">🗑️ Reporte eliminado</string>
+    <string name="sincronizacion_exitosa">✅ Sincronización exitosa</string>
+    <string name="error_sincronizacion">❌ Error en la sincronización</string>
+    <string name="permiso_ubicacion_requerido">⚠️ Se requiere permiso de ubicación</string>
+    <string name="permiso_camara_requerido">⚠️ Se requiere permiso de cámara</string>
+    <string name="obteniendo_ubicacion">📍 Obteniendo ubicación...</string>
+
+    <!-- Logs -->
+    <string name="log_title">📝 Registro de Eventos</string>
+    <string name="log_no_eventos">📭 No hay eventos registrados</string>
+</resources>
